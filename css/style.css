@@ -1,0 +1,114 @@
+/* ===== GLOBAL STYLES ===== */
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right,#0f172a,#0a1f44);
+    color:white;
+}
+
+/* ===== NAVBAR ===== */
+nav{
+    background:black;
+    padding:15px;
+    text-align:right;
+}
+
+nav a{
+    color:#00ff88;
+    margin:0 15px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#4169e1;
+}
+
+/* ===== HERO SECTION ===== */
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background: linear-gradient(to right,#4169e1,#008000);
+}
+
+.profile{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    margin:20px auto;
+    border:5px solid white;
+    background-image:url("../profile.jpg");
+    background-size:cover;
+    background-position:center;
+}
+
+/* ===== CONTAINER ===== */
+.container{
+    width:85%;
+    margin:40px auto;
+    background:#111827;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 0 20px rgba(0,255,136,0.3);
+}
+
+/* ===== INTRO ===== */
+.intro{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* ===== CONTACT LINKS ===== */
+.contact a{
+    display:inline-block;
+    margin:10px 15px;
+    color:#00ff88;
+    font-weight:bold;
+    text-decoration:none;
+}
+
+.contact a:hover{
+    color:#4169e1;
+}
+
+/* ===== CARD STYLE ===== */
+.card{
+    background:#1e293b;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:10px;
+    border-left:5px solid #00ff88;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.02);
+    box-shadow:0 0 15px rgba(65,105,225,0.5);
+}
+
+/* ===== SKILL PROGRESS BAR ===== */
+.progress{
+    background:#1e293b;
+    border-radius:20px;
+    overflow:hidden;
+    height:25px;
+    margin-bottom:20px;
+}
+
+.bar{
+    height:100%;
+    width:75%;
+    background:#00ff88;
+    animation:move 4s infinite alternate;
+}
+
+@keyframes move{
+    from{width:60%;}
+    to{width:90%;}
+}
+
+/* ===== LIST STYLE ===== */
+ul{
+    line-height:1.8;
+}
